@@ -11,11 +11,11 @@ I take slow, manual business work and turn it into software that does it in minu
 Most of my work lives in private client repos, so here is what it does:
 
 - **AI document pipeline (UK ed-tech SaaS).** OCR + OpenAI extraction turned 5,000+ exam PDFs into structured JSON and cut each paper from ~2 hours to 2–3 minutes. I built v1 solo, including AI-generated exams, AI marking and a credit-based Stripe model.
-  `React` `API Gateway` `MongoDB` `OpenAI` `OCR` `Stripe`
+  `React` `API Gateway` `Lambda` `DynamoDB` `Cognito` `OpenAI` `OCR` `Stripe`
 - **Grocery fulfilment platform (UK supermarket).** Live picking, route dispatch, reports and role-based access, in daily production since January 2023 with 40,000+ orders processed. I built it solo, plus the back end of the picker and driver mobile app.
-  `React` `Material UI` `AWS`
+  `React` `Material UI` `API Gateway` `Lambda` `DynamoDB` `Cognito`
 - **IoT leak-monitoring SaaS (US).** A multi-tenant analytics platform for hotel and multifamily properties across 6 US states (~1K sensors), with leak alerts, savings and ROI dashboards, and a sales proposal generator. I built it solo in 4 months.
-  `Next.js` `AppSync GraphQL` `Lambda` `Aurora Serverless` `Cognito`
+  `Next.js` `Vercel` `AppSync GraphQL` `Lambda` `Aurora Serverless` `Cognito`
 
 ## Building now
 
